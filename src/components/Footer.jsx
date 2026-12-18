@@ -51,9 +51,8 @@ export default function Footer() {
       </Reveal>
 
       <div className="border-t border-white/8">
-        <div className="mx-auto flex max-w-7xl flex-col gap-2 px-5 py-5 text-xs text-[#A6B0C3] sm:flex-row sm:items-center sm:justify-between lg:px-8">
+        <div className="mx-auto max-w-7xl px-5 py-5 text-xs text-[#A6B0C3] lg:px-8">
           <p>© {COPYRIGHT_YEAR} {site.name}. All rights reserved.</p>
-          <p>Static website — hosted on GitHub Pages.</p>
         </div>
       </div>
     </footer>

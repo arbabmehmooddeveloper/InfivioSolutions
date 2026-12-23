@@ -62,13 +62,25 @@ export default function Products() {
                 </span>
               </div>
               <p className="min-h-[72px] text-sm leading-6 text-[#A6B0C3]">{product.summary}</p>
-              <Link
-                to={`/products/${product.slug}`}
-                className="link-arrow mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-cyan hover:text-white"
-              >
-                {product.cta}
-                <ArrowRight size={15} />
-              </Link>
+              {product.url ? (
+                <a
+                  href={product.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="link-arrow mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-cyan hover:text-white"
+                >
+                  {product.cta}
+                  <ArrowRight size={15} />
+                </a>
+              ) : (
+                <Link
+                  to={`/products/${product.slug}`}
+                  className="link-arrow mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-cyan hover:text-white"
+                >
+                  {product.cta}
+                  <ArrowRight size={15} />
+                </Link>
+              )}
               <ProductVisual slug={product.slug} />
             </motion.article>
           )

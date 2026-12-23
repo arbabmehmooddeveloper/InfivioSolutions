@@ -37,6 +37,7 @@ export const products = [
   {
     slug: 'dukoon-dost-ai',
     name: 'Dukoon Dost AI',
+    url: 'https://dukaandostai.com/',
     badge: 'AI Product',
     accent: 'purple',
     summary:

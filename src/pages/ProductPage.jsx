@@ -51,7 +51,13 @@ export default function ProductPage() {
         </ul>
 
         <div className="mt-8 flex flex-wrap gap-3">
-          <Link to="/#contact" className="btn-primary">
+          {product.url ? (
+            <a href={product.url} target="_blank" rel="noopener noreferrer" className="btn-primary">
+              Visit {product.name}
+              <ArrowRight size={16} />
+            </a>
+          ) : null}
+          <Link to="/#contact" className={product.url ? 'btn-ghost' : 'btn-primary'}>
             Discuss this product
             <ArrowRight size={16} />
           </Link>

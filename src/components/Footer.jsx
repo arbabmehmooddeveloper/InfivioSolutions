@@ -33,9 +33,21 @@ export default function Footer() {
           <h3 className="mb-4 text-sm font-semibold">Products</h3>
           <div className="flex flex-col gap-2 text-sm text-[#A6B0C3]">
             {products.map((product) => (
-              <Link key={product.slug} to={`/products/${product.slug}`} className="transition-colors duration-300 hover:text-white">
-                {product.name}
-              </Link>
+              product.url ? (
+                <a
+                  key={product.slug}
+                  href={product.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="transition-colors duration-300 hover:text-white"
+                >
+                  {product.name}
+                </a>
+              ) : (
+                <Link key={product.slug} to={`/products/${product.slug}`} className="transition-colors duration-300 hover:text-white">
+                  {product.name}
+                </Link>
+              )
             ))}
           </div>
         </div>
